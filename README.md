@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Naveen Sonkar
 
-<!--
-**NaveenSonkar13/NaveenSonkar13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### IT Professional | Web Development | Data Analytics
 
-Here are some ideas to get you started:
+I'm an MCA graduate and IT professional with practical experience across web development, website management, and data analytics. I build web applications using PHP and Laravel, manage WordPress websites, and create Power BI dashboards to explore business data and generate useful insights.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+
+**Web Development:** PHP, Laravel, JavaScript, Vue.js, Inertia.js, Tailwind CSS, Bootstrap
+
+**Website Management:** WordPress, Elementor, Website Customization, SEO
+
+**Data Analytics:** Power BI, DAX, Power Query, SQL, Microsoft Excel
+
+**Databases:** MySQL, SQLite, PostgreSQL (Learning)
+
+**Development Tools:** Git, GitHub, VS Code, Postman
+
+## Featured Projects
+
+### Marketing Performance Intelligence – Power BI
+
+An interactive Power BI dashboard for analyzing marketing campaigns, revenue, profitability, customer activity, and regional performance.
+
+[View Project on GitHub →](https://github.com/NaveenSonkar13/PowerBI-Marketing-Performance-Analysis)
+
+### Chatrise – Real-Time Chat Application
+
+A personal web application built with Laravel, Vue.js, Inertia.js, and Tailwind CSS, focused on real-time messaging and modern chat functionality.
+
+[View Live Demo →](https://chatrise-z96k.onrender.com/login)
+
+---
+
+*Thanks for visiting my profile!*
