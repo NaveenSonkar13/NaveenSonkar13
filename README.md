@@ -18,6 +18,12 @@ I'm an MCA graduate and IT professional with practical experience across web dev
 
 ## Featured Projects
 
+### Brazilian E-Commerce Sales & Delivery Analytics – Power BI
+
+An interactive Power BI dashboard built using the Brazilian E-Commerce Public Dataset by Olist. Analyzes sales performance, order statuses, product categories, payment methods, customer locations, and delivery efficiency.
+
+[View Project on GitHub →](https://github.com/NaveenSonkar13/Brazilian-Ecommerce-Sales-Analysis)
+
 ### Marketing Performance Intelligence – Power BI
 
 An interactive Power BI dashboard for analyzing marketing campaigns, revenue, profitability, customer activity, and regional performance.
